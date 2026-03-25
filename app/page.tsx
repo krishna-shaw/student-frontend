@@ -26,6 +26,8 @@ export default function Home() {
 
           <Link href ="/students/getbyid" style={styles.smallButton}> Search Students By ID</Link>
 
+          <Link href={"/student"}>student page</Link>
+
         </div>
 
       </div>
